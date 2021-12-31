@@ -1,4 +1,4 @@
-We have the best wooden toys collection in NZ which includes Wood blocks, Wooden garage & construction toy set. Visit our online Wooden toy store to place an online order now.
+We have the best wooden toys collection in NZ which includes Wood blocks, . Visit our online Wooden toy store to place an online order now.
 
 Created to develop key senses through colour, shape, sound and texture. Tahi toys are layered with fun and discovery for developing imaginations. Designed for small, inquisitive hands , non-toxic, rounded edges and no small pieces – ensure safe play every day, while our robust wooden construction means they will remain
 
